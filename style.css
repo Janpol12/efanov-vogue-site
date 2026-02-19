@@ -1,0 +1,142 @@
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --accent: #8e8e8e;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 2rem;
+    border-bottom: 1px solid #eee;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--accent);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: 0.3em;
+}
+
+.hero {
+    height: 90vh;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    background: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.2);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    margin: 0;
+    font-style: italic;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.manifesto {
+    padding: 10rem 2rem;
+}
+
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.manifesto-text p {
+    text-transform: none;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.btn-link {
+    color: var(--text);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.manifesto-image {
+    height: 600px;
+    background: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+}
+
+.gallery {
+    padding: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.grid-item {
+    height: 400px;
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    font-size: 0.7rem;
+    border: 1px solid #eee;
+}
+
+footer {
+    padding: 4rem 2rem;
+    text-align: center;
+    font-size: 0.7rem;
+    color: var(--accent);
+}
