@@ -3,52 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Efanov Beauty Empire | VOGUE Style</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <title>Efanov Beauty Empire | VOGUE Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <div class="loader">
+        <div class="loader-text">EFANOV</div>
+    </div>
+
+    <header class="sticky-header">
         <nav>
-            <span>EST. 2026</span>
+            <div class="nav-left">EST. 2026</div>
             <div class="logo">EFANOV</div>
-            <span>CONTACT</span>
+            <div class="nav-right">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
         </nav>
     </header>
 
     <main>
-        <section class="hero">
-            <div class="hero-image">
-                <div class="overlay"></div>
-                <div class="hero-content">
-                    <h1>The Essence of Beauty</h1>
-                    <p class="subtitle">Продюсерский центр Алексея Васильевича Ефанова</p>
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h1 class="reveal">The Essence of Beauty</h1>
+                <p class="subtitle reveal">Продюсерский центр Алексея Васильевича Ефанова</p>
+                <div class="scroll-indicator">Scroll</div>
+            </div>
+        </section>
+
+        <section class="tabs-section reveal" id="about">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="philosophy">Philosophy</button>
+                <button class="tab-btn" data-tab="casting">Casting</button>
+                <button class="tab-btn" data-tab="excellence">Excellence</button>
+            </div>
+            <div class="tabs-content">
+                <div class="tab-pane active" id="philosophy">
+                    <h2>Манифест Элегантности</h2>
+                    <p>Мы не просто организуем конкурсы. Мы создаем новые стандарты совершенства. В мире, где цифровое встречается с прекрасным, мы выбираем безупречность. Каждый наш проект — это оскароносный шедевр, воплощенный в стиле Vogue.</p>
+                </div>
+                <div class="tab-pane" id="casting">
+                    <h2>Стань частью империи</h2>
+                    <p>Наш кастинг-департамент ищет новые лица, способные стать иконами стиля. Мы предоставляем не просто площадку, а трамплин в мир высокой моды и премиального продакшена.</p>
+                    <button class="btn-premium">Подать заявку</button>
+                </div>
+                <div class="tab-pane" id="excellence">
+                    <h2>Безупречное качество</h2>
+                    <p>От света на съемочной площадке до каждой строчки кода в наших ИИ-агентах — мы стремимся к абсолютному качеству. Инновации и традиции в идеальном балансе.</p>
                 </div>
             </div>
         </section>
 
-        <section class="manifesto">
-            <div class="content-wrapper">
-                <div class="manifesto-text">
-                    <h2>Манифест Элегантности</h2>
-                    <p>Мы не просто организуем конкурсы. Мы создаем стандарты. В мире, где цифровое встречается с прекрасным, мы выбираем безупречность. Каждый проект — это оскароносный шедевр, каждая деталь — в стиле Vogue.</p>
-                    <a href="#" class="btn-link">Узнать больше</a>
-                </div>
-                <div class="manifesto-image"></div>
+        <section class="featured-image reveal">
+            <div class="parallax-wrapper">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1500&q=80" alt="Vogue Style">
             </div>
         </section>
 
         <section class="gallery">
             <div class="grid">
-                <div class="grid-item"><span>Couture</span></div>
-                <div class="grid-item"><span>Excellence</span></div>
-                <div class="grid-item"><span>Innovation</span></div>
+                <div class="grid-item reveal">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="Couture">
+                    <div class="grid-overlay"><span>Couture</span></div>
+                </div>
+                <div class="grid-item reveal">
+                    <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=80" alt="Excellence">
+                    <div class="grid-overlay"><span>Excellence</span></div>
+                </div>
+                <div class="grid-item reveal">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" alt="Innovation">
+                    <div class="grid-overlay"><span>Innovation</span></div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 EFANOV BEAUTY EMPIRE. ALL RIGHTS RESERVED.</p>
+    <footer id="contact">
+        <div class="footer-logo">EFANOV</div>
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">X (Twitter)</a>
+        </div>
+        <p class="copyright">&copy; 2026 EFANOV BEAUTY EMPIRE. ALL RIGHTS RESERVED.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
